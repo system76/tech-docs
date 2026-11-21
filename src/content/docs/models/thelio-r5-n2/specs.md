@@ -3,6 +3,7 @@ title: Thelio Prime (thelio-r5-n2)
 ---
 
 - [External Overview](./external-overview.mdx)
+- [Internal Overview](./internal-overview.md)
 - [Parts & Repairs](./repairs.mdx)
 
 ![Thelio Prime](./img/thelio-r5-n2.avif)
@@ -14,6 +15,7 @@ The System76 Thelio Prime is a desktop with the following specifications:
         - [Ryzen 9 9950X3D](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d.html)
         - [Ryzen 9 9950X](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x.html)
         - [Ryzen 9 9900X](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9900x.html)
+        - [Ryzen 7 9850X3D](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9850x3d.html)
         - [Ryzen 7 9800X3D](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html)
         - [Ryzen 7 9700X](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html)
         - [Ryzen 5 9600X](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html)
@@ -22,7 +24,7 @@ The System76 Thelio Prime is a desktop with the following specifications:
     - AMD B850 chipset
 - Daughterboard
     - [Thelio Io](https://github.com/system76/thelio-io) board running [open-source firmware](https://github.com/system76/qmk_firmware/tree/master/keyboards/system76/thelio_io_2)
-        - Revision 2
+        - Revision 2.3
 - Graphics options
     - One optional dedicated GPU (PCIe 5.0 x16) of up to two-slot height
     - Dedicated GPU size:
@@ -32,12 +34,24 @@ The System76 Thelio Prime is a desktop with the following specifications:
         - Integrated Graphics
             - 1x HDMI 2.1
             - 1x DisplayPort 1.4 over USB-C
+        - [NVIDIA GeForce RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/#specs)
+            - 1x HDMI 2.1b
+            - 3x DisplayPort 2.1b
         - [NVIDIA GeForce RTX 5060 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/#specs)
+            - 1x HDMI 2.1b
+            - 3x DisplayPort 2.1b
+        - [NVIDIA GeForce RTX 5060](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/#specs)
             - 1x HDMI 2.1b
             - 3x DisplayPort 2.1b
         - [NVIDIA GeForce RTX 5050](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5050/#specs)
             - 1x HDMI 2.1b
             - 3x DisplayPort 2.1b
+        - [NVIDIA GeForce RTX 3050](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3050/#specs)
+            - 1x HDMI 2.1
+            - 3x DisplayPort 1.4a
+        - [AMD Radeon RX 9060 XT](https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html)
+            - 1x HDMI 2.1b
+            - 2x DisplayPort 2.1a
 - Expansion
     - 1x PCIe 5.0 x16 (GPU slot)
 - Memory
@@ -54,7 +68,8 @@ The System76 Thelio Prime is a desktop with the following specifications:
     - C13 power cord
     - 650W PSU
     - Tested with the following PSU models (may ship with other tested models):
-        - [FSP Dagger Pro 650W 80+ Gold](https://www.fspgroupusa.com/ecommerce/daggerpro650w.html)
+        - [Enhance ENP-7660B-VK](https://velkase.com/products/enp-7660b)
+        - [Enhance ENP-7660L-VK](https://velkase.com/products/enp-7660l-vk-600w-modular-flex-atx-psu)
 - Sound
     - Back: 3.5mm line out jack, 3.5mm microphone jack, S/PDIF digital audio output
     - Front: 3.5mm combo jack
@@ -75,4 +90,5 @@ The System76 Thelio Prime is a desktop with the following specifications:
         - 1x USB 3.2 Gen 1 Type-C
         - 1x USB 3.2 Gen 1 Type-A
 - Dimensions
-    - 32.7cm × 20.7cm × 29.1cm
+    - 28.8cm × 14.89cm × 28.19cm
+        - Listed dimensions include feet attached in vertical orientation

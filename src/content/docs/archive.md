@@ -44,6 +44,7 @@ The source can be viewed [on GitHub](https://github.com/system76/tech-docs).
 - [Lemur Pro (lemp11)](models/lemp11/specs.md)
 - [Lemur Pro (lemp10)](models/lemp10/specs.md)
 - [Lemur Pro (lemp9)](models/lemp9/specs.md)
+- [Meerkat (meer10)](models/meer10/specs.md)
 - [Meerkat (meer9)](models/meer9/specs.md)
 - [Meerkat (meer8)](models/meer8/specs.md)
 - [Meerkat (meer7)](models/meer7/specs.md)

@@ -132,7 +132,8 @@ The System76 Thelio Major is a desktop with the following specifications:
     - 4x 2.5" SATA III
 - USB
     - Back ports:
-        - 2x Thunderbolt 4
+        - 2x USB4 (Type-C)
+            - Both ports support PCIe tunneling
             - Top port supports DisplayPort over USB-C when using DisplayPort passthrough from dedicated GPU
             - [Intel JHL8540](https://www.intel.com/content/www/us/en/products/sku/193684/intel-jhl8540-thunderbolt-4-controller/specifications.html) controller
         - 4x USB 3.2 Gen 2 (Type-A)
